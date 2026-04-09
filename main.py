@@ -50,5 +50,6 @@ def generate_recommendation(mood):
     return text[len(prompt):].strip()
 
 if __name__ == "__main__":
+    print("Hello")
     app.run(debug=True)
 
